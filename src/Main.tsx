@@ -43,7 +43,7 @@ export const Main: React.FC<Props> = ({steps, themeColors, codeWidth}) => {
 			<AbsoluteFill style={outerStyle}>
 				<AbsoluteFill
 					style={{
-						width: codeWidth || '100%',
+						width: '80%',
 						margin: 'auto',
 					}}
 				>

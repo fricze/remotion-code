@@ -54,10 +54,10 @@ export const calculateMetadata: CalculateMetadataFunction<
 
 	return {
 		durationInFrames: contents.length * defaultStepDuration,
-		width:
-			props.width.type === 'fixed'
-				? Math.max(minimumWidthApplied, props.width.value)
-				: minimumWidthApplied,
+		width: 960,
+		// props.width.type === 'fixed'
+		// 	? Math.max(minimumWidthApplied, props.width.value)
+		// 	: minimumWidthApplied,
 		props: {
 			theme: props.theme,
 			width: props.width,
